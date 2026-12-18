@@ -1,8 +1,8 @@
-# GI-SigLIP2-DINO-HyperKvasir++
+# SigLIP2 on HyperKvasir (23 classes)
 
-Runnable project scaffold for the GI-Endoscopy MegaBank Stage 2 plan.
+Fine-tuning and evaluation of `google/siglip2-base-patch16-224` on the official labelled HyperKvasir split: 10,619 images, 23 classes, with an imbalance-aware setup. Self-supervised pretraining is a later stage. The supervised baseline, split, and metrics come first.
 
-First goal: build the official HyperKvasir 23-class benchmark pipeline correctly, then train `google/siglip2-base-patch16-224` with imbalance-aware fine-tuning. SSL is kept as the later stage; do **not** spend GPU money on SSL until metadata, tar loading, split, metrics, and supervised baseline work.
+The commands below are the RunPod steps used to reproduce that pipeline.
 
 ## Quick start on RunPod
 
